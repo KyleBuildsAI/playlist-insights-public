@@ -1,5 +1,9 @@
 # Playlist Insights
 
+AI-assisted prototype &middot; [Download source](https://github.com/KyleBuildsAI/playlist-insights-public/archive/refs/heads/main.zip)
+
+Run the setup commands from the extracted project folder in a Python virtual environment.
+
 Spotify playlist analytics dashboard. Visualize genres, audio features, mood timelines, and listening patterns for any public playlist.
 
 ## Features
